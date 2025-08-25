@@ -1,0 +1,741 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    margin:0px;
+    padding: 0px;
+    font-size:62.5%;
+    /* 62.5% * 16px=10px = 1rem */
+    background-color:#e0dbd1;
+}
+.container{
+    width:90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.text-center{
+    text-align: center;
+}
+.article-space{
+    background-color:#e0dbd1;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.section{
+    position: inherit;
+    display:block;
+    width:90%;
+    flex-direction: column;
+}
+#body-header{
+    display: block;
+    height: 65vh;
+    opacity: 0.8;
+    background-image: url(image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: scroll;
+    overflow: hidden;
+    font-size: 1.5rem;
+    position: relative;
+    width:90%;
+    margin:0 auto;
+}
+.horizontal-list{
+    margin-top: 1rem;
+    list-style: none;
+    padding-left: 0rem;
+    text-align: left;
+    margin-left:3rem;
+    margin-right:0;
+    margin-bottom:0;
+}
+.horizontal-list li{
+    display: inline-block;
+    margin-right: 1rem;
+}
+.horizontal-list li a{
+    color:#e6aa5f;
+    text-decoration: none;
+    letter-spacing: 0.05rem;
+}
+.nav-menu li a:hover{
+    color:white;
+    border-bottom: 1px solid white;
+    user-select: none;
+    cursor: pointer;
+}
+.nav-menu li a:hover{
+    transition: color 0.3s;
+    user-select: none;
+    cursor: pointer;
+}
+#name-container{
+    margin-top:5vh;
+}
+#blog-name a{
+    font-size: 7.5rem;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.7rem;
+    color:#e3d7be;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+    text-decoration: none;
+    text-shadow: 2px 2px 4px #434e54;
+    transition: color 0.5s, text-shadow 0.5s;
+}
+#blog-name a:hover{
+    color: #fdde58;
+    text-shadow: 3px 3px 7px #434e54;
+}
+.refer-icons{
+    display: flex;
+    justify-content:center;
+}
+.icons{
+    display: grid;
+    grid-template-rows: repeat(1,1fr);
+    grid-template-columns: repeat(4,1fr);
+    width: fit-content;
+    padding:2rem;
+    gap:2rem;
+
+}
+ul.icons li{
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    padding: 1rem;
+    transition: border 0.3s ease-in-out,box-shadow 0.3s ease-in-out;
+}
+
+ul.icons li:hover{
+    border: 1px solid white;
+    box-shadow: 0px 5px 20px rgba(251, 253, 253, 0.708);
+}
+
+.refer-icons-inside li a{
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 50%;
+}
+.refer-icons-inside li a:hover{
+    transition: box-shadow 0.5s;
+    box-shadow: 0px 0px 6px 4px #edceab;
+    user-select: none;
+    cursor: pointer;
+}
+#center-image-section{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 10rem;
+    /* background-color: #e0dbd1; */
+    position: absolute;
+    left:45%;
+}
+#center-image{
+    height: 15rem;
+    width: 15rem;
+    margin-top:-10rem;
+    border-radius: 50%;
+    box-shadow: 0 0 5px 5px white;
+}
+#center-image img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius:50%;
+}
+.About-Bible-Section{
+    display:flex;
+    flex-direction: column;
+    background-color: white;
+    padding:2rem;
+    border-radius: 1.6rem;
+    width:90%;
+    box-shadow: 0px 5px 20px rgb(47, 79, 79, 0.08);
+    margin:0 auto;
+}
+.title-about-bible{
+    background-color: #e6aa5f;
+    color: white;
+    text-transform: uppercase;
+}
+.title-about-bible h1{
+    text-align: left;
+}
+.About-the-Bible{
+    background-color: #f0ebe2;
+    padding:2rem;
+}
+.About-the-Bible ol> li.outer-li::marker{
+    font-size: 1.5rem;
+}
+
+.About-the-Bible ol> li.outer-li  h3{
+    font-size: 2.5rem;
+}
+.About-Bible-Section ol> li.outer-li ul> li.outer-li-inner-li h4{
+    font-size: 2rem;
+}
+.About-Bible-Section ol> li.outer-li ul> li.outer-li-inner-li ul>li.key-sections h5{
+    font-size: 2rem;
+}
+.About-the-Bible li p{
+    font-size: 2rem;
+    padding-left:2rem;
+}
+.About-the-Bible ol{
+    font-size: 2rem;
+}
+.About-the-Bible ol> li.outer-li ul{
+    padding-left: 5rem;
+}
+
+.table-inner-section {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #fefdfb;
+    padding: 2rem 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    margin-top: 1%;
+    border-radius: 1.2rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+    width: 90%;
+    margin-left: 6.05rem;
+    margin-right: 6.05rem;
+}
+table {
+    border-collapse: collapse;
+    background-color: #f5f2ed;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+table th,
+table td {
+    padding: 1.2rem 1.6rem;
+    text-align: left;
+    border: 1.5px solid #d2c7b9;
+    font-size: 2rem;
+    color: #333;
+}
+
+table th {
+    background-color: #e6aa5f;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: auto-fit;
+}
+
+table tr:nth-child(even) {
+    background-color: #f0ebe2;
+}
+
+table tr:hover {
+    background-color: #fce8d5;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.Bible-study-section{
+    background: linear-gradient(to right, #fdfcfb, #e2d1c3);
+    padding: 3rem 1.5rem;
+    border-radius: 16px;
+    box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.05);
+    margin: 2rem auto;
+    width: 90%;
+    margin:0 auto;
+    transition: all 0.3s ease-in-out;
+}
+
+.Bible-study-sites{
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #f5f2ed;
+    border-radius: 12px;
+    justify-content:space-around;
+    align-items: center;
+    position: relative;
+    z-index: 0;
+}
+.site-outer {
+    display: flex;
+    position: relative;
+    flex-wrap: wrap;
+    padding: 1%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    margin:0.5%;
+    border-radius: 12px;
+    z-index: 1;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+.site-outer:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    background-color: #fce8d5;
+    z-index: 10;
+}
+.site-1{
+    background-color: #731f15;
+    padding: 1px 1px;
+    height: 15rem;
+    width: 15rem;
+    border-radius: 0.8rem;
+    border: 2px solid rgb(115, 31, 21);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15),
+                0 10px 20px rgba(0, 0, 0, 0.2),
+                0 0 8px rgba(230, 170, 95, 0.6);
+    transition: box-shadow 0.3s ease;
+}
+.site-1 img{
+    object-fit: cover;
+    border-radius: 0.8rem;
+    height: 100%;
+    width: 100%;
+}
+.site-1:hover {
+    box-shadow: 
+        0 8px 12px rgba(0, 0, 0, 0.25),
+        0 16px 30px rgba(0, 0, 0, 0.3),
+        0 0 12px rgba(115, 31, 21, 0.8);
+}
+.pop-up-info{
+    position: absolute;
+    top: 50%;
+    left: -20px;
+    width: fit-content;
+    background-color: #e6aa5f;
+    padding: 1%;
+    border: 2px solid whitesmoke;
+    border-radius: 10px 10px 10px 10px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease-in-out;
+    z-index: 1;
+    text-align:left;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    font-size: large;
+    justify-content: space-between;
+}
+span{
+    display: flex;
+    padding:10px;
+}
+.pop-up-info ul{
+    list-style: inside;
+    padding:0;
+    margin-left:0.1rem;
+    margin-right:0.1rem;
+}
+.pop-up-info ul li{
+    white-space: nowrap;
+}
+.progress-bar{
+    display: flex;
+    height:auto;
+    width:95%;
+    margin-top: 2%;
+    margin-left: 5%;
+}
+.percent-bar-outer{
+    display:flex;
+    height:inherit;
+    width:inherit;
+    background-color: white;
+    border-radius: 10px 10px 10px 10px;
+}
+.percent-bar-inner{
+    border-radius: 10px 10px 10px 10px;
+    height: inherit;
+    width:0%;
+    background-color: #731f15;
+    transition: width 1s ease-in-out;
+}
+.site-outer:hover .pop-up-info{
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    pointer-events: auto;
+    
+}
+.site-outer:hover .percent-bar-inner{
+    width:90%;
+}
+
+.site-2{
+    background: linear-gradient(to right, #4d97d6, #2e6490);
+    padding: 1.5px 1.5px;
+    height: 15rem;
+    width: 15rem;
+    border-radius: 0.8rem;
+    border: 2px solid #4a92cf;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15),
+                0 10px 20px rgba(0, 0, 0, 0.2),
+                0 0 8px rgba(230, 170, 95, 0.6);
+    transition: box-shadow 0.3s ease;
+}
+.site-2 img{
+    object-fit: contain;
+    height:100%;
+    width:100%;
+    /* border-radius: 0.8rem; */
+    
+}
+.site-2:hover {
+    box-shadow: 
+        0 8px 12px rgba(0, 0, 0, 0.25),
+        0 16px 30px rgba(0, 0, 0, 0.3),
+        0 0 12px rgba(74, 146, 207, 0.8);
+}
+/*site-3 styles*/
+.site-3{
+    background-color: rgb(0, 123, 190);
+    padding: 10px 10px;
+    height: 15rem;
+    width: 15rem;
+    border-radius: 0.8rem;
+    border: 2px solid #007bbe;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15),
+                0 10px 20px rgba(0, 0, 0, 0.2),
+                0 0 8px rgba(0, 123, 190, 0.6);
+    transition: box-shadow 0.3s ease;
+    /* position: relative; */
+}
+
+.site-3 img{
+    object-fit: contain;
+    height: 100%;
+    width: 100%;
+    /* border-radius: 0.8rem; */
+    
+}
+.site-3:hover {
+    box-shadow: 
+        0 8px 12px rgba(0, 0, 0, 0.25),
+        0 16px 30px rgba(0, 0, 0, 0.3),
+        0 0 12px rgba(74, 146, 207, 0.8);
+}
+/*site-4 styles*/
+.site-4{
+    background: linear-gradient(to bottom, #c73c35, #7f2628);
+    padding: 10px 10px;
+    height: 15rem;
+    width: 15rem;
+    border-radius: 0.8rem;
+    border: 2px solid rgb(199, 60, 53);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15),
+                0 10px 20px rgba(0, 0, 0, 0.2),
+                0 0 8px rgba(199, 60, 53, 0.6);
+    transition: box-shadow 0.3s ease;
+    /* position: relative; */
+}
+.site-4 img{
+    object-fit: contain;
+    height: 100%;
+    width: 100%;
+    /* border-radius: 0.8rem; */
+    
+}
+.site-4:hover {
+    box-shadow: 
+        0 8px 12px rgba(0, 0, 0, 0.25),
+        0 16px 30px rgba(0, 0, 0, 0.3),
+        0 0 12px rgba(199, 60, 53, 0.8);
+}
+/*site-5 styles*/
+.site-5{
+    background-color: #6b6b6b;
+    padding: 10px 10px;
+    height: 10rem;
+    width: 25rem;
+    border-radius: 0.8rem;
+    border: 2px solid #6b6b6b;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15),
+                0 10px 20px rgba(0, 0, 0, 0.2),
+                0 0 8px rgb(107, 107, 107);
+    transition: box-shadow 0.3s ease;
+    /* position: relative; */
+}
+.site-5 img{
+    object-fit: contain;
+    height: 100%;
+    width: 100%;
+    /* border-radius: 0.8rem; */
+    
+}
+.site-5:hover {
+    box-shadow: 
+        0 8px 12px rgba(0, 0, 0, 0.25),
+        0 16px 30px rgba(0, 0, 0, 0.3),
+        0 0 12px rgba(107, 107, 107, 0.8);
+}
+/*site-6 styles*/
+.site-6{
+    background-color: rgb(244, 244, 244);
+    padding: 10px 10px;
+    height: 15rem;
+    width: 15rem;
+    border-radius: 0.8rem;
+    border: 2px solid #f4f4f4;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15),
+                0 10px 20px rgba(0, 0, 0, 0.2),
+                0 0 8px rgb(244, 244, 244);
+    transition: box-shadow 0.3s ease;
+    /* position: relative; */
+}
+.site-6 img{
+    object-fit: contain;
+    height: 100%;
+    width: 100%;
+    /* border-radius: 0.8rem; */
+    
+}
+.site-6:hover {
+    box-shadow: 
+        0 8px 12px rgba(0, 0, 0, 0.25),
+        0 16px 30px rgba(0, 0, 0, 0.3),
+        0 0 12px rgba(244, 244, 244, 0.8);
+}
+/*site-7 styles*/
+.site-7{
+    background-color: #ffffff;
+    padding: 10px 10px;
+    height: 15rem;
+    width: 15rem;
+    border-radius: 0.8rem;
+    border: 2px solid rgb(255, 255, 255);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15),
+                0 10px 20px rgba(0, 0, 0, 0.2),
+                0 0 8px #ffffff;
+    transition: box-shadow 0.3s ease;
+    /* position: relative; */
+}
+.site-7 img{
+    object-fit: contain;
+    height: 100%;
+    width: 100%;
+    /* border-radius: 0.8rem; */   
+}
+.site-7:hover {
+    box-shadow: 
+        0 8px 12px rgba(0, 0, 0, 0.25),
+        0 16px 30px rgba(0, 0, 0, 0.3),
+        0 0 12px rgba(255, 255, 255, 0.8);
+}
+/*site-8 styles*/
+.site-8{
+    background-color: rgb(34, 34, 34);
+    padding: 10px 10px;
+    height: 15rem;
+    width: 15rem;
+    border-radius: 0.8rem;
+    border: 2px solid rgb(34, 34, 34);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15),
+                0 10px 20px rgba(0, 0, 0, 0.2),
+                0 0 8px rgb(34, 34, 34);
+    transition: box-shadow 0.3s ease;
+    /* position: relative; */
+}
+.site-8 img{
+    object-fit: contain;
+    height: 100%;
+    width: 100%;
+    /* border-radius: 0.8rem; */
+    
+}
+.site-8:hover {
+    box-shadow: 
+        0 8px 12px rgba(0, 0, 0, 0.25),
+        0 16px 30px rgba(0, 0, 0, 0.3),
+        0 0 12px rgba(34, 34, 34, 0.8);
+}
+#site-title {
+    font-size: 2rem; /* Increase size */
+    font-weight: bold;
+    color: #5b5a5a;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.bible-study-section{
+    display: flex;
+    flex-direction: column;
+    width:90%;
+    margin:0 auto;
+    height: fit-content;
+    background-color: #e2d1c3;
+    justify-content: center;
+    padding: 30px;
+    border-radius: 1.2rem;
+}
+.title-about-bible{
+    font-size: 4.5rem;
+}
+.bible-study-section h1{
+    display: block;
+    background-color: whitesmoke;
+    text-align: center;
+    font-size: 45px;
+    text-transform: uppercase;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #5fbb39;
+    border-radius: 16px;
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.25);
+}
+.ref{
+    justify-items: center;
+    justify-content: center;
+    margin: 0;
+    z-index: 1;
+}
+.ref-icon {
+    width:55px;
+    height:55px;
+    position:sticky;
+    z-index: 2;
+    top: 65rem;
+}
+.ref-icon img{
+    width: 100%;
+    height:100%;
+} 
+.outer-study-section{
+    width: 100%;
+    height: 100%;
+    display:grid;
+    box-sizing: border-box;
+    border-radius: 16px;
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.25);
+    background-color: #e6aa5f;
+    grid-template-rows: repeat(7,1fr);
+    grid-template-columns: 1fr 1px 1fr;
+    padding: 20px;
+    margin: 0;
+    /* position: relative; */
+}
+.inner-study-section{
+    display: block;
+    width: 95%;
+    height: fit-content;
+    background-color: white;
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.25);
+    padding: 5px;
+    border-radius: 16px;
+    margin-left:5px;
+}
+.inner-study-section h3{
+    text-align: center;
+    font-size: 35px;
+}
+.message{
+    display: flex;
+    width: 100%;
+    padding-left: 20px;
+    padding-top: 0;
+    font-size: 2rem;
+}
+
+.day-2{
+    grid-row:2/3;
+    grid-column: 3/3;
+    justify-self: end;
+}
+.day-3{
+    grid-row:3/4;
+    grid-column: 1/2;
+}
+.day-4{
+    grid-row:4/5;
+    grid-column: 3/3;
+    justify-self: end;
+}
+.day-5{
+    grid-row:5/6;
+    grid-column: 1/2;
+}
+.day-6{
+    grid-row:6/7;
+    grid-column: 3/3;
+    justify-self: end;
+}
+.day-7{
+    grid-row:7/8;
+    grid-column: 1/2;
+}
+.column{
+    display: block;
+    width: 3px;
+    border-radius: 5px;  
+    background-image: repeating-linear-gradient(
+        to bottom,
+        #6b6b6b,
+        #6b6b6b 4px,
+        transparent 4px,
+        transparent 8px
+    );
+    box-shadow: 0 18px 17px rgba(0, 0, 0, 0.25);
+    margin-left: 3px;
+    margin-right: 3px;
+    z-index: 1;
+}
+.c1{
+    grid-row: 1/1;
+    grid-column: 2/3;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+.c2{
+    grid-row: 2/2;
+    grid-column: 2/3;
+    border-radius: 0px;
+}
+.c3{
+    grid-row: 3/3;
+    grid-column: 2/3;
+    border-radius: 0px;
+}
+.c4{
+    grid-row: 4/4;
+    grid-column: 2/3;
+    border-radius: 0px;
+}
+.c5{
+    grid-row: 5/5;
+    grid-column: 2/3;
+    border-radius: 0px;
+}
+.c6{
+    grid-row: 6/6;
+    grid-column: 2/3;
+    border-radius: 0px;
+}
+.c7{
+    grid-row: 7/7;
+    grid-column: 2/3;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+
+@media only screen and (max-width:88rem){
+    html,body{
+        font-size: 50%;
+    }
+}
